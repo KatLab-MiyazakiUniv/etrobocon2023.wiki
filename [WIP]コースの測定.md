@@ -58,7 +58,7 @@ sudo apt install pdf2svg
 コース図のPDFファイルがあるディレクトリへ移動し、以下のコマンドを実行する。
 ```
 pdf2svg [変換対象のPDFファイル名] [変換後のSVG画像ファイル名]
-pdf2svg 2022_competition_course_v1.0_cs6ol_50percent.pdf 2022et-course.svg  # 実行例
+pdf2svg 2023_competition_course_v1.0_cs6ol_50percent.pdf 2023et-course.svg  # 実行例
 ```
 
 #### 変換したSVG画像をFusion 360でスケッチとして読み込む
