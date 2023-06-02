@@ -6,19 +6,34 @@
 
 ## Googleスタイル
 ※これはGoogleスタイルの説明であるため、型アノテーションを使っていません。
-```
-def func(arg1, arg2):
-    """Summary line.
 
-    Extended description of function.
+### クラスの場合
+```
+class sampleClass() :
+    """クラスの説明タイトル
+
+    クラスについての説明文
+
+    Attributes:
+        属性の名前 (属性の型): 属性の説明
+    """
+```
+
+### 関数の場合
+```
+def func(arg1, arg2) :
+    """関数の説明タイトル.
+
+    関数についての説明文
 
     Args:
-        arg1 (int): Description of arg1
-        arg2 (str): Description of arg2
+        引数の名前 (引数の型): 引数の説明
 
     Returns:
-        bool: Description of return value
+        戻り値の型: 戻り値の説明
 
+    Note:
+        注意事項などを記載
     """
     return True
 ```
@@ -26,7 +41,7 @@ def func(arg1, arg2):
 docstring が1行で終わる場合は、同じ行を """ で閉じるようにしてください
 ```
 def func():
-    """Summary line."""
+    """関数の説明タイトル."""
 ```
 
 
