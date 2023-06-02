@@ -1,6 +1,6 @@
 # ドキュメントコメント
-- Pythonのクラスや関数のコメントはドキュメントコメント(Googleスタイル)を採用する。
-- 関数の引数には型アノテーションを使う
+- Pythonのクラスや関数のコメントはドキュメントコメント(Googleスタイル)を採用する
+- 関数の引数には型アノテーションを使用する
 
 [Google スタイルの docstring をドキュメントに取り込む](https://www.sphinx-doc.org/ja/master/usage/extensions/napoleon.html)
 
