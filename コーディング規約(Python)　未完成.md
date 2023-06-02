@@ -2,8 +2,6 @@
 - Pythonのクラスや関数のコメントはドキュメントコメント(Googleスタイル)を採用する
 - 関数の引数には型アノテーションを使用する
 
-[Google スタイルの docstring をドキュメントに取り込む](https://www.sphinx-doc.org/ja/master/usage/extensions/napoleon.html)
-
 ## Googleスタイル
 ※これはGoogleスタイルの説明であるため、型アノテーションを使っていません。
 
@@ -89,3 +87,7 @@ def func() -> Union[str, int]:
     return a
 ```
 
+# 参考
+[Google スタイルの docstring をドキュメントに取り込む](https://www.sphinx-doc.org/ja/master/usage/extensions/napoleon.html)
+
+[関数の戻り値が複数ある場合の型ヒントの書き方](https://www.tecrab.com/articles/python-type-hint-multi-return.html)
