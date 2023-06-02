@@ -5,7 +5,7 @@
 [Google スタイルの docstring をドキュメントに取り込む](https://www.sphinx-doc.org/ja/master/usage/extensions/napoleon.html)
 
 ## Googleスタイル
-これはGoogleスタイルの説明であるため、型アノテーションを使っていません。
+※これはGoogleスタイルの説明であるため、型アノテーションを使っていません。
 ```
 def func(arg1, arg2):
     """Summary line.
